@@ -1,0 +1,9 @@
+# Arquivos gerados
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+*.spec
+downloads/
+history.json
